@@ -1,0 +1,8 @@
+- step: click
+  text: Increment
+- step: click
+  text: Decrement
+- step: click
+  text: Decrement
+- step: click
+  text: Decrement
